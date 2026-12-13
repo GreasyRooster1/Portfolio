@@ -101,6 +101,7 @@ export function Experience(props) {
                 <BrickListItem img={xcode} color={"#0cc0fa"} name={"X Code"} links={[{txt:"Homepage",href:"https://developer.apple.com/xcode/"}]}/>
             {/*Open Router*/}
             {/*Oracle Cloud*/}
+            {/*Sqlite*/}
             </BrickList>
 
         </PageSection>
